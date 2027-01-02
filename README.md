@@ -1,5 +1,11 @@
 # Micro Gaming website
 
+The public site runs at https://microgamingofficial.vercel.app/ with English and Hindi homepages. Both have a direct Android download, a QR code to open the download section on a phone, a Free Fire format guide, sample tournament screens and links to the official streams.
+
+## Android releases
+
+The `downloads` directory contains the signed Android release APK. Keep its versioned filename, size and SHA-256 in sync across both homepages. The Android update script in the separate app workspace checks these before publishing. No credentials or signing keys belong in this repository. Test the APK link from the production URL after deployment. Players who installed from Google Play should update through Play.
+
 English aur Hindi dono mein standalone website hai. HTML, CSS, JavaScript, fonts aur images ZIP mein hain. Google login, database, API key ya npm install ki zaroorat nahi hai.
 
 ## GitHub aur Vercel

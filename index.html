@@ -4,62 +4,124 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b0e">
-  <title>Micro Gaming | Mobile esports tournaments</title>
-  <meta name="description" content="Find community mobile esports tournaments, book solo or team slots and review your results in the Micro Gaming app.">
+  <title>Micro Gaming | Free mobile tournaments &amp; Android APK</title>
+  <meta name="description" content="Download Micro Gaming for Android. Join free mobile esports tournaments, book a solo or squad slot, get custom room details and follow the leaderboard.">
+  <meta property="og:title" content="Micro Gaming · Free mobile tournaments">
+  <meta property="og:image" content="https://microgamingofficial.vercel.app/assets/arena.png">
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="hi" href="./hi/">
   <link rel="icon" href="./assets/logo.png">
+  <link rel="preload" href="./assets/barlowcondensed.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./home.css">
   <script src="./site.js" defer></script>
 </head>
-<body>
+<body class="landing">
 <a class="skip" href="#main">Skip to content</a>
 <header id="top">
-  <div class="wrap header-row">
-    <a href="./" class="brand" aria-label="Micro Gaming Home"><span class="emblem"><img src="./assets/logo.png" width="1254" height="1254" alt=""></span><span>MICRO GAMING</span></a>
-    <nav id="navigation" aria-label="Main navigation">
-      <a href="./" aria-current="page">Home</a>
-      <a href="#how">How it works</a>
-      <a href="./privacy/">Privacy Policy</a>
-      <a href="./terms/">Terms of Service</a>
-      <span class="mobile-only"><a href="#faq">Player FAQs</a><a href="./support/">Support</a><a href="./delete-account/">Account deletion</a></span>
-    </nav>
-    <div class="tools">
-      <a class="language" href="./hi/" lang="hi" hreflang="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>हिंदी</a>
-      <a class="support-link" href="./support/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v5a4 4 0 0 1-4 4h-4"/><rect x="3" y="11" width="4" height="7" rx="1.5"/><rect x="17" y="11" width="4" height="7" rx="1.5"/></svg>Support</a>
-      <button class="burger" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
-    </div>
+ <div class="wrap header-row">
+  <a class="brand" href="./" aria-label="Micro Gaming"><span class="emblem"><img src="./assets/logo.webp" width="1254" height="1254" alt=""></span><span>MICRO GAMING</span></a>
+  <nav id="navigation" aria-label="Main navigation">
+   <a href="#top" aria-current="page">Home</a>
+   <a href="#tournaments">Tournaments</a>
+   <a href="#how">How to play</a>
+   <a href="#faq">FAQs</a>
+   <a href="./support/">Support</a>
+   <span class="mobile-only"><a href="#download">Download APK</a><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Service</a></span>
+  </nav>
+  <div class="tools">
+    <a class="language" href="./hi/" lang="hi" hreflang="hi"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg>हिंदी</a>
+    <a class="nav-apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download APK</a>
+    <button class="burger" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
   </div>
+ </div>
 </header>
 <main id="main">
 <section class="hero">
-  <img class="landscape" src="./assets/arena.png" alt="" width="1672" height="941" fetchpriority="high">
+  <img class="landscape" src="./assets/arena.webp" alt="" width="1672" height="941" fetchpriority="high">
   <div class="wrap hero-inner">
-    <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Community esports</div>
-    <h1>Find your<br><em>next match.</em></h1>
-    <p>Join solo, duo and squad tournaments on Micro Gaming. Book your slot, get room details and track results in one mobile app.</p>
-    <div class="actions"><a class="primary" href="#how">Explore the app<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-    <a class="secondary" href="#faq">Player FAQs<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+    <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Mobile esports · India</div>
+    <h1>Your next<br><em>match awaits.</em></h1>
+    <p>Join free tournaments on Micro Gaming. Play solo, duo or squad, get your room ID and track your rank.</p>
+    <div class="actions"><a class="primary apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 2.5 4m11.5-4L16.5 7"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18a11.5 11.5 0 0 1 23 0ZM5 13a1.25 1.25 0 1 0 2.5 0A1.25 1.25 0 0 0 5 13m11.5 0a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 0 0-2.5 0"/></svg>Download APK<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a><a class="stream-link" target="_blank" rel="noopener noreferrer" href="https://kick.com/microgamingofficial"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="#53fc18" stroke="none" d="M2 2h7v5h2.5V4.5H14V2h8v7h-2.5v2.5H17v1h2.5V15H22v7h-8v-2.5h-2.5V17H9v5H2Z"/></svg>Watch on Kick<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="release-meta"><span data-release>v1.0.7 · 66.5 MB · Android 7.0+</span><a href="#download">Install guide</a></div>
   </div>
 </section>
-<div class="wrap"><div class="resources"><a href="./privacy/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5v6c0 5.1 3.3 8.9 8.5 11 5.2-2.1 8.5-5.9 8.5-11V5zM8.5 11.5l2.5 2.6 4.8-5"/></svg><span><strong>Privacy Policy</strong><small>How we use your data</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="./terms/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l5 5v15H5zM14 2v6h6M9 12h7M9 16h5"/></svg><span><strong>Terms of Service</strong><small>Rules for taking part</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="./delete-account/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 12-4M16 15l6 6m-6 0 6-6"/></svg><span><strong>Account deletion</strong><small>Request account removal</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
-<section class="wrap guide" id="how">
+<div class="game-strip" aria-label="Supported games">
+  <div class="wrap"><span>Free Fire</span><i aria-hidden="true"></i><span>BGMI</span><i aria-hidden="true"></i><span>Call of Duty Mobile</span><i aria-hidden="true"></i><span>Valorant</span><i aria-hidden="true"></i><span>PUBG Mobile</span></div>
+</div>
+<section class="wrap formats" id="tournaments">
+  <div class="section-lead"><div><div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Free Fire customs</div>
+    <h2>Choose your mode</h2></div>
+    <p>Tap a mode to see team sizes and maps. The app shows which tournaments are open for entry.</p>
+  </div>
+  <div class="mode-grid">
+  <div class="mode">
+    <button class="mode-cover" aria-haspopup="dialog" aria-controls="mode-0">
+      <img class="mode-scene" loading="lazy" src="./assets/bermuda.jpg" alt="">
+      <span class="mode-info"><strong lang="en">Battle Royale</strong><small>Solo · Duo · Squad</small></span>
+      <span class="mode-more"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+    </button>
+    <dialog id="mode-0" aria-labelledby="mode-name-0">
+      <form method="dialog"><button class="close-dialog" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+      <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Free Fire</div><h3 id="mode-name-0" lang="en">Battle Royale</h3>
+      <strong>Solo · Duo · Squad</strong><p>Choose a solo slot or come as a team. Full-map matches can have up to 48 players. Some customs also offer a 1v1 format.</p>
+      <h4>Maps</h4><p>Bermuda, NeXTerra, Purgatory, Kalahari, Solara</p>
+      <a class="primary apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 2.5 4m11.5-4L16.5 7"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18a11.5 11.5 0 0 1 23 0ZM5 13a1.25 1.25 0 1 0 2.5 0A1.25 1.25 0 0 0 5 13m11.5 0a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 0 0-2.5 0"/></svg>Download APK<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+    </dialog>
+  </div>
+  <div class="mode">
+    <button class="mode-cover" aria-haspopup="dialog" aria-controls="mode-1">
+      <img class="mode-scene" loading="lazy" src="./assets/nexterra.jpg" alt="">
+      <img loading="lazy" class="faces" src="./assets/clash-squads.webp" alt="">
+      <span class="mode-info"><strong lang="en">Clash Squad</strong><small>4v4 · 8 players</small></span>
+      <span class="mode-more"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+    </button>
+    <dialog id="mode-1" aria-labelledby="mode-name-1">
+      <form method="dialog"><button class="close-dialog" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+      <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Free Fire</div><h3 id="mode-name-1" lang="en">Clash Squad</h3>
+      <strong>4v4 · 8 players</strong><p>Two squads of four face off. Check the map and team rules, then book together if team registration is open. Your captain will need each player’s registered UID.</p>
+      <h4>Maps</h4><p>Bermuda, NeXTerra, Purgatory, Kalahari, Solara</p>
+      <a class="primary apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 2.5 4m11.5-4L16.5 7"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18a11.5 11.5 0 0 1 23 0ZM5 13a1.25 1.25 0 1 0 2.5 0A1.25 1.25 0 0 0 5 13m11.5 0a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 0 0-2.5 0"/></svg>Download APK<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+    </dialog>
+  </div>
+  <div class="mode">
+    <button class="mode-cover" aria-haspopup="dialog" aria-controls="mode-2">
+      <img class="mode-scene" loading="lazy" src="./assets/iron-cage.webp" alt="">
+      <span class="mode-info"><strong lang="en">Lone Wolf</strong><small>1v1 · 2v2</small></span>
+      <span class="mode-more"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+    </button>
+    <dialog id="mode-2" aria-labelledby="mode-name-2">
+      <form method="dialog"><button class="close-dialog" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+      <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Free Fire</div><h3 id="mode-name-2" lang="en">Lone Wolf</h3>
+      <strong>1v1 · 2v2</strong><p>Play a head-to-head duel or bring one teammate for a 2v2. Match the slot number in your booking when you enter Iron Cage.</p>
+      <h4>Maps</h4><p>Iron Cage</p>
+      <a class="primary apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 2.5 4m11.5-4L16.5 7"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18a11.5 11.5 0 0 1 23 0ZM5 13a1.25 1.25 0 1 0 2.5 0A1.25 1.25 0 0 0 5 13m11.5 0a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 0 0-2.5 0"/></svg>Download APK<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+    </dialog>
+  </div>
+  </div>
+</section>
+<section class="guide wrap" id="how">
   <div class="tutorial">
-    <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>App walkthrough</div>
-    <h2>How it works</h2>
+    <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Inside the app</div>
+    <h2>How to play</h2>
     <div class="steps">
-    <div class="step">
-      <h3><button aria-expanded="true" aria-controls="step-0" data-image="./assets/site-home-en.png"><span class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6h10q3 0 4 5l1 6q0 5-5 0l-2-2H9l-2 2q-5 5-5 0l1-6q1-5 4-5Z M6 10.5h4m-2-2v4M15 11h.1m2.9-2h.1"/></svg></span>Find a tournament<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></h3>
-      <p id="step-0">Sign in with Google and link your in-game name and UID. Choose a game, then check the map, start time and rules before you join.</p>
-    </div>
-<div class="step">
-      <h3><button aria-expanded="false" aria-controls="step-1" data-image="./assets/site-slots-en.png"><span class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1.5"/></svg></span>Reserve your slot<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></h3>
-      <p id="step-1">Pick an open slot and confirm your entry. For a team booking, get permission before entering your teammates’ registered UIDs.</p>
-    </div>
-<div class="step">
-      <h3><button aria-expanded="false" aria-controls="step-2" data-image="./assets/site-results-en.png"><span class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zm0 2H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v5m-5 1h10"/></svg></span>Check the leaderboard<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></h3>
-      <p id="step-2">Play in the game’s own app. Once the organiser publishes the result, open your match history to see your rank, kills and reward details.</p>
-    </div>
+      <div class="step">
+        <h3><button aria-expanded="true" aria-controls="step-0" data-image="./assets/site-home-en.png"><span class="step-icon" aria-hidden="true">01</span><span class="step-label">Find a tournament</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></h3>
+        <p id="step-0">Sign in with Google and set up your profile with your in-game name, UID, mobile number and state. Check the map, format, rules and start time before you enter.</p>
+      </div>
+      <div class="step">
+        <h3><button aria-expanded="false" aria-controls="step-1" data-image="./assets/site-slots-en.png"><span class="step-icon" aria-hidden="true">02</span><span class="step-label">Book your slot</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></h3>
+        <p id="step-1">Select an open slot and confirm your free entry. For a team booking, the captain enters each teammate’s registered UID with their permission.</p>
+      </div>
+      <div class="step">
+        <h3><button aria-expanded="false" aria-controls="step-2" data-image="./assets/site-room-en.png"><span class="step-icon" aria-hidden="true">03</span><span class="step-label">Join the custom room</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></h3>
+        <p id="step-2">We create the room and release the ID and password before the match. Open My matches, copy the details and join your reserved slot in the game. Keep the password private.</p>
+      </div>
+      <div class="step">
+        <h3><button aria-expanded="false" aria-controls="step-3" data-image="./assets/site-results-en.png"><span class="step-icon" aria-hidden="true">04</span><span class="step-label">See where you finished</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></h3>
+        <p id="step-3">After the match, we check the scores and publish the leaderboard. Open History for your rank and kills. If the match lists a prize, we send it to the winner by UPI after checking the result.</p>
+      </div>
     </div>
   </div>
   <figure>
@@ -67,24 +129,50 @@
     <figcaption>App preview · Sample match</figcaption>
   </figure>
 </section>
-<section class="qa-band" id="faq"><div class="wrap faq-layout">
-  <div><div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Help centre</div><h2>Player FAQs</h2>
-  <a class="plain" href="./support/">Contact support<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-  <div class="questions"><details><summary>Why do I need Google sign-in?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>Micro Gaming uses your Google account to match you with your player profile, bookings and results. Sign in with the same account each time. See our <a href="./privacy/">Privacy Policy</a> for details.</div></details>
-<details><summary>Can I change my game UID?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>Your in-game name can change. The UID stays linked to that game and account, so double-check it before confirming. You can add a different game in Profile → Game accounts.</div></details>
-<details><summary>Where do I find the room ID and password?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>Open My matches and select your confirmed booking. The organiser sets the release time. Room details appear there when they’re available. Keep them private.</div></details>
-<details><summary>Is there a fee to play?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>Public tournaments in this version are free to enter. Any checkout labelled as a test is a simulation. You don’t need to send money to reserve a free slot.</div></details>
-<details><summary>How can I report an incorrect result?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div>Go to Profile → Support & feedback → New complaint or feedback. Choose Wrong result, select your match and describe what happened. You can attach a screenshot. Need help signing in? Contact <a href="./support/">Support</a>.</div></details></div>
-</div></section>
+<section class="broadcast">
+  <div class="wrap broadcast-inner">
+    <img loading="lazy" src="./assets/championship.webp" alt="">
+    <div class="broadcast-body">
+      <div class="eyebrow"><span aria-hidden="true" class="stripe"></span>From the organiser</div>
+      <h2>Watch match day<br>on <em>Kick.</em></h2>
+      <p>We set the map, open the slots and host each custom room. Watch selected matches on Kick, then check the official standings in the app. Follow us for the next stream time.</p>
+      <div class="channels"><a class="stream-link" target="_blank" rel="noopener noreferrer" href="https://kick.com/microgamingofficial"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="#53fc18" stroke="none" d="M2 2h7v5h2.5V4.5H14V2h8v7h-2.5v2.5H17v1h2.5V15H22v7h-8v-2.5h-2.5V17H9v5H2Z"/></svg>Kick<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="stream-link" target="_blank" rel="noopener noreferrer" href="https://www.twitch.tv/microgamingofficial"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h17v13l-5 5h-4l-4 3v-3H3V6zm6 5v5m5-5v5"/></svg>Twitch<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="stream-link" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/micro_gaming_official"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg>Instagram<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </div>
+  </div>
+</section>
+<section class="qa-band" id="faq">
+ <div class="wrap faq-layout">
+  <div><div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Player support</div><h2>Player FAQs</h2><a class="plain" href="./support/">Contact support<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+  <div class="questions">
+   <details><summary>How do I install the APK?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>On Android, tap Download APK on this page. Open the downloaded file and choose Install. If Android asks, allow this browser to install the app and turn that permission off again afterwards. Keep Play Protect on.</div></details>
+   <details><summary>Already installed from Google Play?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>Keep using Google Play for updates. The website APK uses a different signing certificate and may not install over your Play version. If you installed from this website, use this page for updates.</div></details>
+   <details><summary>Do I need to pay to play?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>Public tournaments are free to enter. Never send money to reserve a slot. The organiser lists any winner’s prize in the tournament details. A UPI ID is optional at signup.</div></details>
+   <details><summary>Where do I play the match?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>Micro Gaming handles the booking, room details and results. You play in the original game, so install it separately and use the game UID you registered. Check the event rules before you join.</div></details>
+   <details><summary>What if no matches are open?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>New matches appear when we publish a tournament. Check the bell in the app for announcements and follow our Instagram for schedule updates.</div></details>
+   <details><summary>How do I report a wrong result?<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div>Open Profile → Support & feedback in the app. Select your match, explain what happened and attach a screenshot. If you can’t sign in, visit <a href="./support/">Support</a>.</div></details>
+  </div>
+ </div>
+</section>
+<section class="get-app" id="download">
+ <div class="wrap download-inner">
+  <div><div class="eyebrow"><span aria-hidden="true" class="stripe"></span>Micro Gaming for Android</div>
+   <h2>Get the app</h2>
+   <p>Download the APK on your Android phone. Open it from Downloads, tap Install, then sign in with Google. Already using the Google Play build? Update through Play.</p>
+   <div class="download-row"><a class="primary apk" href="./downloads/Micro-Gaming-1.0.7-9.apk" download data-apk><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 2.5 4m11.5-4L16.5 7"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18a11.5 11.5 0 0 1 23 0ZM5 13a1.25 1.25 0 1 0 2.5 0A1.25 1.25 0 0 0 5 13m11.5 0a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 0 0-2.5 0"/></svg>Download APK<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a><span data-release>v1.0.7 · 66.5 MB · Android 7.0+</span></div>
+   <details class="integrity"><summary>Verify file (SHA-256)<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><code data-sha256>b94be2fd9939011ca7e133fd2d82075af356974dc1a855fb6239387afa02a9a3</code></details>
+  </div>
+  <figure class="scan"><img src="./assets/scan-en.svg" loading="lazy" width="170" height="170" alt="QR code to open this page on Android"><figcaption>Scan with your phone</figcaption></figure>
+ </div>
+</section>
 </main>
 <footer><div class="wrap">
-  <div class="foot-main">
-    <div><a href="./" class="brand" aria-label="Micro Gaming Home"><span class="emblem"><img src="./assets/logo.png" width="1254" height="1254" alt=""></span><span>MICRO GAMING</span></a><p><a class="email" href="mailto:developerparasmani@gmail.com">developerparasmani@gmail.com</a></p></div>
-    <div class="foot-links"><h2>App</h2><a href="./" aria-current="page">Home</a><a href="#how">How it works</a><a href="#faq">Player FAQs</a></div>
-    <div class="foot-links"><h2>Policies & support</h2><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Service</a><a href="./delete-account/">Account deletion</a><a href="./support/">Support</a></div>
-    <a class="top-link" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
-  </div>
-  <div class="copyright">© 2026 Micro Gaming<span>Community esports</span></div>
+ <div class="foot-main">
+  <div><a class="brand" href="./" aria-label="Micro Gaming"><span class="emblem"><img src="./assets/logo.webp" width="1254" height="1254" alt=""></span><span>MICRO GAMING</span></a><p><a class="email" href="mailto:developerparasmani@gmail.com">developerparasmani@gmail.com</a></p></div>
+  <div class="foot-links"><h2>App</h2><a href="#tournaments">Tournaments</a><a href="#how">How to play</a><a href="#faq">Player FAQs</a><a href="#download">Download APK</a></div>
+  <div class="foot-links"><h2>Policies & support</h2><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Service</a><a href="./delete-account/">Account deletion</a><a href="./support/">Support</a></div>
+  <a class="top-link" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+ </div>
+ <div class="copyright">© 2027 Micro Gaming<span>Community esports</span></div>
 </div></footer>
 </body>
 </html>

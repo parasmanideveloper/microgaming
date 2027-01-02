@@ -1,0 +1,201 @@
+/* Home shares the type, menu, tour and footer with the policy pages. */
+.landing .wrap { width:min(88%,1250px) }
+.landing header {background:#090b0e;}
+.landing .header-row { min-height:76px }
+.nav-apk,.stream-link,.release-meta,.download-row,.channels,.section-lead {
+  display:flex;align-items:center;
+}
+.nav-apk,.stream-link,.apk { font-weight:800; line-height:1.2; gap:10px; justify-content:center }
+.nav-apk { color:var(--bg); background:var(--lime); padding:0 18px; height:43px; border-radius:7px; white-space:nowrap }
+.nav-apk svg {width:18px;stroke-width:2.35}
+.nav-apk:hover {background:#d6ff80}
+.landing .hero-inner {min-height:clamp(555px,44.2vw,730px); padding-block:clamp(50px,5vw,82px)}
+.landing .landscape { object-position:60% 4% }
+.landing .hero::after {
+  background:linear-gradient(90deg,#080a0eee,rgba(8,10,14,.82) 22%,#080a0e5a 54%,transparent 71%),
+    linear-gradient(0deg,#070a0de6,transparent 33%);
+}
+.landing .hero h1 { font-size:clamp(80px,8.1vw,130px);line-height:.96;letter-spacing:-.02em;margin:18px 0 22px -3px; }
+.landing .hero p { font-size:clamp(16px,1.32vw,19px); max-width:min(49%,485px); line-height:1.65; color:#e1e3e6; }
+.landing .actions {gap:14px;margin-top:30px}
+.apk {flex-shrink:0; min-height:56px; font-size:16px; padding-inline:22px }
+.apk svg:first-child {width:25px;height:25px}
+.apk svg:last-child {margin-left:5px; width:19px;}
+.stream-link {color:white; border-radius:8px; border:1px solid #ffffff52; background:#090b0e87; padding-inline:20px; min-height:56px; font-size:15px}
+.stream-link svg:last-child {width:16px;height:16px;color:#b5bac2}
+.stream-link:hover {border-color:var(--lime);background:#17191b;transform:translateY(-2px)}
+.release-meta {flex-wrap:wrap; gap:6px 16px; margin-top:16px; color:#c6c9cd; font-size:13px;font-weight:650}
+.release-meta a {color:white; text-decoration:underline; text-underline-offset:3px; text-decoration-color:#ffffff85}
+.release-meta a:hover {color:var(--lime)}
+.game-strip {color:var(--bg);background:var(--lime);overflow:hidden}
+.game-strip .wrap {display:flex; align-items:center;justify-content:space-between; min-height:68px;gap:15px}
+.game-strip span {font:700 clamp(22px,2.1vw,33px)/1 var(--display); text-transform:uppercase;white-space:nowrap}
+.game-strip i {display:block; width:14px;height:17px;transform:skew(-18deg); background:linear-gradient(90deg,currentColor 35%, transparent 35% 65%,currentColor 65%); opacity:.5 }
+.formats {padding-block:82px 92px}
+.section-lead {justify-content:space-between;gap:30px;align-items:end;margin-bottom:32px}
+.landing main h2 { font:700 clamp(48px,4.8vw,76px)/1 var(--display); text-transform:uppercase; letter-spacing:-.015em; margin-top:14px }
+.section-lead p,.broadcast-body p,.download-inner p {font-size:16px;line-height:1.75;color:var(--soft);text-wrap:pretty}
+.section-lead p {max-width:390px; margin-bottom:2px}
+.mode-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px }
+.mode-cover { display:flex;position:relative;isolation:isolate;border-radius:15px;overflow:hidden;align-items:flex-end;justify-content:space-between;gap:6px; width:100%; aspect-ratio:1.27;text-align:left; padding:clamp(18px,2vw,30px);background:#12151a}
+.mode-cover::after,.mode-cover::before,.mode-cover img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.mode-cover::after,.mode-cover::before {content:""}
+.mode-cover::after { z-index:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff24 }
+.mode-cover::before {background:linear-gradient(0deg,#07090efc,#080c10bd 27%,#080b1012 72%);z-index:-1}
+.mode-cover img {z-index:-3;transition:transform .4s ease}
+.mode-cover .mode-scene {object-position:50% 30%;filter:saturate(1.28)}
+.mode-cover .faces { z-index:-2;object-fit:fill;height:auto;top:5%; }
+.mode-cover:hover img,.mode-cover:focus-visible img {transform:scale(1.05)}
+.mode-cover:hover::after {box-shadow:inset 0 0 0 1px var(--lime)}
+.mode-info {display:grid;gap:8px}
+.mode-info strong, .mode dialog h3 {font:700 clamp(31px,3vw,48px)/1 var(--display);text-transform:uppercase; color:white}
+.mode-info small {color:#d8dce0;font-size:15px;font-weight:700}
+.mode-more {display:grid;place-items:center; border:1px solid #ffffff50; width:39px;height:39px;border-radius:50%;flex:none;transition:background .2s}
+.mode-cover:hover .mode-more {background:var(--lime);color:#0b0d0e}
+.mode dialog {color:var(--text);background:#14181d;border-radius:18px;border:1px solid #353b42;width:min(92%,470px);padding:32px;max-height:86dvh;}
+.mode dialog::backdrop {background:#010205cc;backdrop-filter:blur(5px)}
+.mode dialog h3 {font-size:44px;margin:20px 0 9px}
+.mode dialog strong {color:var(--lime)}
+.mode dialog h4 {margin:14px 0 0}
+.mode dialog p {color:#c3c7ce;margin-top:8px}
+.mode dialog .apk {margin-top:24px;width:100%}
+.close-dialog {position:absolute;right:14px;top:14px;display:grid;place-items:center;background:#252a31;border-radius:50%;width:40px;height:40px}
+html:has(dialog[open]) { overflow:hidden }
+.landing .guide {border-top:1px solid var(--line);padding:90px 0}
+.landing .guide h2 {margin-bottom:27px}
+.landing .step-icon {font:700 20px var(--display)}
+.landing .step button[aria-expanded=true]>svg {transform:rotate(90deg)}
+.broadcast {overflow:hidden;background:#011411}
+.broadcast-inner {position:relative; isolation:isolate; padding-block:78px; min-height:435px; display:flex;align-items:center}
+.broadcast-inner>img {position:absolute;inset:0 -7% 0 auto;width:85%;height:100%;object-fit:cover;z-index:-2;object-position:62% 40%}
+.broadcast-inner::after {content:"";position:absolute;inset:0 -10%;z-index:-1;background:linear-gradient(90deg,#011411 22%,#011411c9 42%,transparent 71%,transparent 96%,#011411)}
+.broadcast-body {max-width:55%}
+.broadcast-body p {color:#d5deda;margin-top:19px;max-width:490px}
+.landing h2 em {color:var(--lime);font-style:normal}
+.channels {gap:12px;margin-top:27px;flex-wrap:wrap}
+.channels .stream-link {padding-inline:15px;font-size:14px;min-height:46px;background:#050c0e9c}
+.channels .stream-link:nth-child(2) svg:first-child {color:#bd95ff}
+.channels .stream-link:last-child svg:first-child {color:#ff92b3}
+.landing .faq-layout h2 {margin-bottom:14px}
+.landing .qa-band {background:#0b0e12}
+.get-app {background:radial-gradient(ellipse at 80% 100%,#223019 0%,transparent 51%),#11151a;border-top:1px solid var(--line)}
+.download-inner {display:flex; justify-content:space-between;align-items:center;gap:42px;padding-block:74px}
+.download-inner>div {max-width:655px; min-width:0}
+.download-inner p {margin-top:17px}
+.download-row {gap:14px 22px;flex-wrap:wrap;margin-top:26px}
+.download-row span {color:#c7cdd3;font-size:14px}
+.integrity {max-width:530px;border:0;margin-top:5px}
+.integrity summary {font-size:13px;font-weight:600;color:#c8cdd3;justify-content:start;gap:6px;padding:12px 0}
+.integrity svg {width:15px;height:15px}
+.integrity code {font-size:13px;word-break:break-all;user-select:all;color:#e3e5eb}
+.scan {text-align:center;flex:none;margin-right:8%}
+.scan img {width:180px;background:white;border-radius:13px}
+.scan figcaption {font-size:14px;padding-top:10px;color:#d1d6cf}
+html[lang=hi] .landing .hero h1 {font-size:clamp(59px,6vw,98px);line-height:1.2;letter-spacing:-.03em;margin:22px 0 10px}
+html[lang=hi] .landing main h2 {font:900 clamp(39px,4vw,62px)/1.24 Devanagari,sans-serif;letter-spacing:-.025em}
+html[lang=hi] .landing .hero p {font-size:18px}
+html[lang=hi] .landing .eyebrow {font-size:15px;letter-spacing:normal}
+@media(max-width:1150px){
+ .landing .wrap {width:91%}
+ .landing .header-row {gap:12px}
+ .nav-apk {padding-inline:13px}
+ .landing #navigation {gap:19px}
+ .mode-grid {gap:15px}
+ .landing .hero p {max-width:50%}
+ .channels .stream-link {padding-inline:11px}
+ .scan {margin-right:3%}
+}
+@media(max-width:980px){
+ .landing .header-row {min-height:68px}
+ .landing #navigation {gap:3px}
+ .landing .hero-inner {min-height:535px}
+ .landing .hero h1 {font-size:8.8vw}
+ .landing .hero p {max-width:55%;font-size:16px}
+ .landing .hero::after {background:linear-gradient(90deg,#090c10eb,#090c10a6 49%,transparent 78%),linear-gradient(0deg,#080b0fd6,transparent 60%)}
+ .landing .landscape {object-position:70% top}
+ .formats,.landing .guide {padding-block:64px}
+ .section-lead p {max-width:41%;font-size:14px}
+ .mode-cover {aspect-ratio:.94;padding:15px;}
+ .mode-cover .faces {height:74%;top:0}
+ .mode-more {width:31px;height:31px}
+ .mode-more svg {width:17px}
+ .mode-info strong {font-size:clamp(24px,3.35vw,32px)}
+ .mode-info small {font-size:13px}
+ .broadcast-body {max-width:59%}
+ .broadcast-inner {padding-block:58px}
+ .broadcast-inner>img {width:90%;object-position:62% 50%;right:-12%}
+ .channels {gap:9px}
+ .channels .stream-link {gap:6px}
+ .channels .stream-link svg:last-child {display:none}
+ .scan {margin:0}
+}
+@media(max-width:740px){
+ .landing .wrap {width:calc(100% - 40px)}
+ .landing .header-row {min-height:65px}
+ .nav-apk {display:none}
+ .landing .hero-inner {min-height:0;padding-block:clamp(190px,49vw,282px) 35px}
+ .landing .landscape {height:clamp(338px,90vw,460px);object-position:80% top}
+ .landing .hero::after {background:linear-gradient(0deg,var(--bg) 0,var(--bg) calc(100% - clamp(338px,90vw,460px) + 1px),#080a0d55 calc(100% - 162px),transparent),linear-gradient(90deg,#080a0d70,transparent 81%)}
+ .landing .hero h1 {font-size:clamp(44px,14vw,85px); margin:14px 0 16px -1px}
+ html[lang=hi] .landing .hero h1 {font-size:clamp(39px,11.5vw,66px);margin:14px 0 8px}
+ .landing .hero p,html[lang=hi] .landing .hero p {max-width:470px;font-size:15px;line-height:1.65}
+ .landing .actions {margin-top:21px;gap:10px}
+ .apk,.stream-link {min-height:50px;font-size:14px;padding-inline:15px;gap:8px}
+ .actions .apk svg:last-child {display:none}
+ .actions .stream-link svg:last-child {display:none}
+ .release-meta {margin-top:14px;font-size:12px;gap:8px 14px}
+ .game-strip .wrap {min-height:54px;gap:10px;width:calc(100% - 32px)}
+ .game-strip span {font-size:clamp(15px,3.4vw,23px)}
+ .game-strip i {height:12px;width:9px}
+ .formats,.landing .guide,.download-inner {padding-block:54px}
+ .section-lead {display:block;margin-bottom:22px}
+ .section-lead p {max-width:460px;margin-top:12px;font-size:15px}
+ .landing main h2 {font-size:clamp(39px,10.5vw,57px);margin-top:11px}
+ html[lang=hi] .landing main h2 {font-size:clamp(32px,8.5vw,43px)}
+ .mode-grid {grid-template-columns:1fr}
+ .mode-cover {aspect-ratio:2.24; padding:20px}
+ .mode-cover .faces {height:auto;top:-8%}
+ .mode-info {gap:5px}
+ .mode-info strong {font-size:34px}
+ .mode-info small {font-size:14px}
+ .mode-more {height:37px;width:37px}
+ .mode dialog {padding:25px}
+ .landing .guide h2 {margin-bottom:18px}
+ .landing .guide figure {margin-block:6px 15px}
+ .landing .phone {width:194px}
+ .landing .step p {padding-left:0}
+ .landing .step-icon {font-size:17px}
+ .broadcast-inner {padding-block:225px 46px}
+ .broadcast-inner>img {left:-36%;width:154%;height:310px;max-width:none;object-position:70% 26%}
+ .broadcast-inner::after {background:linear-gradient(180deg,transparent 100px,#011411 291px)}
+ .broadcast-body {max-width:none}
+ .broadcast-body p,.download-inner p {font-size:15px;margin-top:14px}
+ .channels {margin-top:20px}
+ .channels .stream-link {font-size:13px;min-height:42px;padding-inline:10px}
+ .channels .stream-link svg {width:18px}
+ .landing .faq-layout h2 {margin-bottom:0}
+ .download-inner {display:block}
+ .scan {display:none}
+ .download-row {gap:12px}
+ .download-row span {font-size:13px}
+ .download-row .apk {width:100%;font-size:16px;min-height:55px}
+}
+@media(max-width:535px){
+ .game-strip .wrap {min-height:50px;gap:5px;}
+ .game-strip span {font-size:3.4vw}
+ .game-strip i {width:1.5vw;height:2.6vw}
+ .actions>* {flex:1 1 auto;white-space:nowrap;padding-inline:7px}
+}
+@media(max-width:379px){
+ .landing .wrap {width:calc(100% - 32px)}
+ .landing .hero h1 {font-size:13.7vw}
+ .landing .actions {gap:7px}
+ .actions .apk,.actions .stream-link {font-size:12px;gap:6px}
+ .actions .apk svg:first-child {width:20px}
+ .channels .stream-link {font-size:12px;padding-inline:7px}
+ .channels {gap:6px}
+ .release-meta {font-size:11px;gap:6px 10px}
+}
+@media(prefers-reduced-motion:reduce) {
+ .mode-cover:hover img, .mode-cover:focus-visible img, .stream-link:hover {transform:none}
+}

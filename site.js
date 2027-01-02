@@ -40,11 +40,22 @@ function preview(active) {
     document.getElementById(step.getAttribute('aria-controls')).hidden = step !== active;
   }
   demo.src = active.dataset.image;
-  demo.alt = active.textContent.trim();
+  demo.alt = active.querySelector('.step-label').textContent;
 }
 if (steps.length) {
   preview(steps[0]);
   steps.forEach(step => step.addEventListener('click', () => preview(step)));
+}
+
+for (const button of document.querySelectorAll('.mode-cover')) {
+  const dialog = document.getElementById(button.getAttribute('aria-controls'));
+  button.addEventListener('click', () => dialog.showModal());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const r = dialog.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right ||
+        event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+  });
 }
 
 const contents = [...document.querySelectorAll('aside nav a')];
